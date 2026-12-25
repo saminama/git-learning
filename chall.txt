@@ -1,1 +1,1 @@
-sky is black
+sky=red
