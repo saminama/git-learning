@@ -1,2 +1,2 @@
 clone text
-sky=10
+sky=20
